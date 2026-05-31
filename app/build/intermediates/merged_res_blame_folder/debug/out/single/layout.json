@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-mergeDebugResources-49:\\layout\\item_bullet.xml",
+        "source": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-main-52:\\layout\\item_bullet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-mergeDebugResources-49:\\layout\\activity_result.xml",
+        "source": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-main-52:\\layout\\activity_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-mergeDebugResources-49:\\layout\\activity_symptom.xml",
+        "source": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-main-52:\\layout\\activity_symptom.xml"
+    },
+    {
+        "merged": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-mergeDebugResources-49:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-main-52:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-mergeDebugResources-49:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-main-52:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.medipredict.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "com.medipredict.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-mergeDebugResources-49:\\layout\\item_symptom.xml",
+        "source": "C:\\Users\\kisha\\.gradle\\daemon\\8.13\\com.medipredict.app-main-52:\\layout\\item_symptom.xml"
+    }
+]

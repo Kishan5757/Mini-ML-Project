@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00BFA5</color>
+    <color name="accent_dark">#00897B</color>
+    <color name="accent_light">#E0F2F1</color>
+    <color name="bg_card">#1A1A1A</color>
+    <color name="bg_main">#0A0000</color>
+    <color name="bg_splash">#0A0000</color>
+    <color name="black">#000000</color>
+    <color name="chip_bg">#EEF2FF</color>
+    <color name="chip_selected_bg">#1565C0</color>
+    <color name="chip_selected_text">#FFFFFF</color>
+    <color name="chip_stroke">#90CAF9</color>
+    <color name="chip_text">#1565C0</color>
+    <color name="confidence_high">#2E7D32</color>
+    <color name="confidence_high_bg">#E8F5E9</color>
+    <color name="confidence_low">#C62828</color>
+    <color name="confidence_low_bg">#FFEBEE</color>
+    <color name="confidence_medium">#F57F17</color>
+    <color name="confidence_medium_bg">#FFF8E1</color>
+    <color name="divider">#E0E7FF</color>
+    <color name="gradient_end">#00BFA5</color>
+    <color name="gradient_start">#1565C0</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="section_diet">#E8F5E9</color>
+    <color name="section_diet_icon">#388E3C</color>
+    <color name="section_medicine">#E8EAF6</color>
+    <color name="section_medicine_icon">#3949AB</color>
+    <color name="section_precaution">#FFF3E0</color>
+    <color name="section_precaution_icon">#F57C00</color>
+    <color name="text_hint">#757575</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#BDBDBD</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="card_padding">18dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="icon_large">48dp</dimen>
+    <dimen name="icon_medium">28dp</dimen>
+    <dimen name="icon_small">20dp</dimen>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_subtitle">16sp</dimen>
+    <dimen name="text_title">24sp</dimen>
+    <string name="analyzing">Analyzing your symptoms…</string>
+    <string name="app_name">MediPredict</string>
+    <string name="confidence">Confidence Level</string>
+    <string name="confidence_pct">%1$d%%</string>
+    <string name="diet">Diet &amp; Nutrition</string>
+    <string name="disclaimer">⚠ Consult a doctor before taking any medication. This is AI-generated guidance only.</string>
+    <string name="feature_1_desc">AI-powered analysis of your symptoms</string>
+    <string name="feature_1_title">Disease Prediction</string>
+    <string name="feature_2_desc">Suggested medicines for your condition</string>
+    <string name="feature_2_title">Medicine Guide</string>
+    <string name="feature_3_desc">Personalised diet and precaution tips</string>
+    <string name="feature_3_title">Diet &amp; Care</string>
+    <string name="features_title">What MediPredict Can Do</string>
+    <string name="get_started">Get Started</string>
+    <string name="home">Home</string>
+    <string name="medicines">Recommended Medicines</string>
+    <string name="new_prediction">New Prediction</string>
+    <string name="no_internet">No internet connection. Please check your network.</string>
+    <string name="precautions">Precautions</string>
+    <string name="predict_btn">Analyze Symptoms</string>
+    <string name="result_title">Diagnosis Result</string>
+    <string name="search_symptoms">Search symptoms…</string>
+    <string name="select_at_least">Please select at least 3 symptoms.</string>
+    <string name="select_symptoms">Select Your Symptoms</string>
+    <string name="tagline">Smart Health. Smarter You.</string>
+    <style name="MediPredict.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:paddingStart">32dp</item>
+        <item name="android:paddingEnd">32dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="elevation">6dp</item>
+    </style>
+    <style name="MediPredict.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardBackgroundColor">@color/bg_card</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+    <style name="MediPredict.Chip" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipCornerRadius">20dp</item>
+    </style>
+    <style name="MediPredict.Toolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+    <style name="Theme.MediPredict" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/bg_main</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+    <style name="Theme.MediPredict.Splash" parent="Theme.MediPredict">
+        <item name="android:windowBackground">@color/bg_splash</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+</resources>
